@@ -95,6 +95,6 @@ window.OCTOBER_SESSIONS = [
   }
 ];
 // Explicit dates prevent accidentally reopening hidden later October sessions.
-window.PUBLIC_SESSION_IDS = ["L1-20261205-EN", "L1-20261212-EN", "L1-20270116-EN"];
+window.PUBLIC_SESSION_IDS = ["L1-20261212-EN", "L1-20270116-EN"];
 
 window.SOLD_OUT_SESSION_IDS = ["L1-20261003-EN", "L1-20261003-ZH"];
